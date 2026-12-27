@@ -4,7 +4,7 @@ import styled, { keyframes } from "styled-components";
 import { Check, User } from "lucide-react";
 import MeetwiseLogo from "../components/MeetwiseLogo";
 
-const API_URL = "http://localhost:5000/api/auth/register";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/auth/register`;
 const EMAIL_PATTERN = /^\S+@\S+\.\S+$/;
 
 
